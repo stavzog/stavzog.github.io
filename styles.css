@@ -23,7 +23,7 @@
 }
 
 html {
-  background: #fff;
+  background: #f6f6f6;
   color: var(--ink);
   scroll-behavior: smooth;
 }
@@ -79,9 +79,17 @@ summary:focus-visible {
   width: 26px;
   height: 12px;
   margin-bottom: 15px;
+  padding: 0;
   border: .5px solid #888;
+  appearance: none;
   background: linear-gradient(90deg, var(--pink) 0 33.33%, var(--blue) 33.33% 66.66%, var(--green) 66.66%);
+  cursor: pointer;
   vertical-align: middle;
+}
+
+.tailors:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
 }
 
 .meta {
@@ -224,5 +232,3 @@ details > ol {
   width: max-content;
   transform: translateX(-50%);
 }
-
-
